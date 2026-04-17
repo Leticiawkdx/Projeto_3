@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notas Escolares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Controle de Notas</h1>
+
+        <div class="card">
+            <h3>Cadastro de Aluno</h3>
+            <div class="form-group">
+                <input type="text" id="nome" placeholder="Nome do Aluno">
+                <input type="number" id="nota1" placeholder="Nota 1" min="0" max="10">
+                <input type="number" id="nota2" placeholder="Nota 2" min="0" max="10">
+                <button onclick="cadastrar()">Cadastrar Aluno</button>
+            </div>
+        </div>
+
+        <div id="areaDestaque" class="card destaque" style="display: none;">
+            <h3> Alunos com Média 10 (Top 5)</h3>
+            <ul id="listaDez"></ul>
+        </div>
+
+        <div class="card">
+            <h3>Lista de Alunos</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>N1</th>
+                        <th>N2</th>
+                        <th>Média</th>
+                        <th>Situação</th>
+                        <th>Ações</th> 
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
